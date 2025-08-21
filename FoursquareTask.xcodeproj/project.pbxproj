@@ -29,9 +29,22 @@
 		2BE097BB2E54FF4200BCD253 /* FoursquareTaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoursquareTaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2BB3543D2E55BA980031B690 /* Exceptions for "FoursquareTask" folder in "FoursquareTask" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2BE097A32E54FF4000BCD253 /* FoursquareTask */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		2BE097A62E54FF4000BCD253 /* FoursquareTask */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2BB3543D2E55BA980031B690 /* Exceptions for "FoursquareTask" folder in "FoursquareTask" target */,
+			);
 			path = FoursquareTask;
 			sourceTree = "<group>";
 		};
@@ -400,6 +413,8 @@
 				DEVELOPMENT_TEAM = FU4635KL3Z;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FoursquareTask/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "app want to get your location to match you with the nearst venues";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +443,8 @@
 				DEVELOPMENT_TEAM = FU4635KL3Z;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FoursquareTask/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "app want to get your location to match you with the nearst venues";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
